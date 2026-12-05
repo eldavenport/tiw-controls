@@ -31,6 +31,7 @@ and CSVs are committed under `figs/`.
 | `misfit_cost.py` | cross-window normalized model–data cost (χ²/obs) for prior/noVel/Vel, per obs type. |
 | `profile_windows.py` | Argo/TAO RMSE profiles across the four assimilation windows. |
 | `spectra.py` | ω–k / frequency / wavenumber spectra over the TIW window, with equatorial-wave dispersion curves. |
+| `mechanism.py` | fix-the-background vs direct-wave-forcing (L1 mean meridional structure + attribution, L2 barotropic instability criterion, L3 wind-increment forcing test). Reduces 3D → `cache/meridstruct_<run>.nc`. `TIW_FAMILY=vel\|novel`. |
 
 `TODO.md` is the detailed, running project log (per-figure notes, open threads).
 

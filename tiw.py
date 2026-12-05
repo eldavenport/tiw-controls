@@ -319,6 +319,16 @@ def fraction_explained(m_prior, m_initialT, m_full):
     return np.nan if denom == 0 else (m_prior - m_initialT) / denom
 
 
+def label_panels(axes, loc=(0.03, 0.97), **kw):
+    """Annotate axes with (a), (b), ... in the order given. Default: all new
+    multi-panel figures get these — pass the axes in reading order."""
+    import string
+    style = dict(fontsize=14, va='top', ha='left')
+    style.update(kw)
+    for i, ax in enumerate(axes):
+        ax.text(*loc, f'({string.ascii_lowercase[i]})', transform=ax.transAxes, **style)
+
+
 # ---- gridded obs loaders (SST / SSH) ----------------------------------------
 def _read_fortran(filename, nx, ny, nt):
     data = np.fromfile(filename, dtype='>f4').reshape((nx, ny, nt), order='F')
