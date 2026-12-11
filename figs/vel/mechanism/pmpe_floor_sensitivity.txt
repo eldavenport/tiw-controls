@@ -1,0 +1,5 @@
+PmPe integrated 0-120 m and 2-6N (same units/scaling as L4_attribution, x1e4) vs |d_z rho| floor (kg m-4)
+floor          prior     noVel       Vel   floored frac (0-40 m, Vel)
+1e-03      16661.206 14413.566 12626.123   0.49
+2e-03      11088.853  9348.376  8396.357   0.71
+5e-03       6131.652  4974.195  4768.799   0.86
